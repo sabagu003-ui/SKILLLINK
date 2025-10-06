@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Home - SkillLink</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="navbar">
+      <div class="logo"><div class="mark">SL</div>SkillLink</div>
+      <div class="nav-links">
+        <a href="home.html">Explore</a>
+        <a href="browse.html">Browse</a>
+        <a href="profile.html">My Profile</a>
+        <a href="login.html" class="btn-outline">Logout</a>
+      </div>
+    </header>
+
+    <main style="margin-top:20px">
+      <section class="hero">
+        <div class="left">
+          <h2>Find the right student for your task</h2>
+          <p class="muted">Post requests, receive offers and hire with confidence.</p>
+          <div class="search-bar">
+            <input id="q2" placeholder="Search skills, names, projects...">
+            <button onclick="location.href='browse.html?q='+encodeURIComponent(document.getElementById('q2').value)">Search</button>
+          </div>
+        </div>
+        <div class="right">
+          <img src="assets/banner2.jpg" alt="banner" style="max-width:320px;border-radius:10px">
+        </div>
+      </section>
+
+      <h3 style="margin-top:22px">Featured Students</h3>
+      <div class="grid">
+        <div class="card">
+          <div style="display:flex;gap:12px;align-items:center">
+            <img src="assets/student1.jpg" class="profile-img" alt="">
+            <div>
+              <strong>Ayesha Khan</strong>
+              <div class="muted">Graphic Designer • PKR 1500</div>
+            </div>
+          </div>
+          <div style="margin-top:12px;display:flex;gap:8px">
+            <a class="btn-outline" href="profile.html">View Profile</a>
+            <a class="btn-primary" href="chat.html">Chat</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div style="display:flex;gap:12px;align-items:center">
+            <img src="assets/student2.jpg" class="profile-img" alt="">
+            <div>
+              <strong>Ali Raza</strong>
+              <div class="muted">Web Developer • PKR 2000</div>
+            </div>
+          </div>
+          <div style="margin-top:12px;display:flex;gap:8px">
+            <a class="btn-outline" href="profile.html">View Profile</a>
+            <a class="btn-primary" href="chat.html">Chat</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div style="display:flex;gap:12px;align-items:center">
+            <img src="assets/student3.jpg" class="profile-img" alt="">
+            <div>
+              <strong>Saba</strong>
+              <div class="muted">Visual Designer • PKR 1200</div>
+            </div>
+          </div>
+          <div style="margin-top:12px;display:flex;gap:8px">
+            <a class="btn-outline" href="profile.html">View Profile</a>
+            <a class="btn-primary" href="chat.html">Chat</a>
+          </div>
+        </div>
+      </div>
+
+      <h3 style="margin-top:22px">Categories</h3>
+      <div class="grid">
+        <div class="card"><img src="assets/design.png" class="profile-img" alt=""><div style="margin-top:8px"><strong>Graphic Design</strong><div class="muted">Posters, logos, banners</div></div></div>
+        <div class="card"><img src="assets/webdev.png" class="profile-img" alt=""><div style="margin-top:8px"><strong>Web Development</strong><div class="muted">Sites, dashboards, scripts</div></div></div>
+        <div class="card"><img src="assets/writing.png" class="profile-img" alt=""><div style="margin-top:8px"><strong>Content Writing</strong><div class="muted">Essays, descriptions</div></div></div>
+        <div class="card"><img src="assets/marketing.png" class="profile-img" alt=""><div style="margin-top:8px"><strong>Digital Marketing</strong><div class="muted">Campaigns, posters</div></div></div>
+      </div>
+    </main>
+
+    <footer class="footer">© SkillLink - University Marketplace</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

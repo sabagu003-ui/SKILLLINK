@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Browse - SkillLink</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="navbar">
+      <div class="logo"><div class="mark">SL</div>SkillLink</div>
+      <div class="nav-links">
+        <a href="home.html">Explore</a>
+        <a href="browse.html">Browse</a>
+        <a href="profile.html">My Profile</a>
+      </div>
+    </header>
+
+    <main style="margin-top:18px">
+      <div style="display:flex;gap:18px;align-items:flex-start">
+        <aside style="width:280px">
+          <div class="form">
+            <h4>Filters</h4>
+            <label>Category</label>
+            <select><option>All</option><option>Design</option><option>Programming</option></select>
+            <label>Budget</label>
+            <select><option>Any</option><option>Under 1000</option><option>1000-2000</option></select>
+            <label>Rating</label>
+            <select><option>Any</option><option>4+</option><option>4.5+</option></select>
+          </div>
+        </aside>
+
+        <section style="flex:1">
+          <h3>Search Results</h3>
+          <div class="grid">
+            <div class="card">
+              <div style="display:flex;gap:12px;align-items:center">
+                <img src="assets/student1.jpg" class="profile-img" alt="">
+                <div style="flex:1">
+                  <strong>Ayesha Khan</strong>
+                  <div class="muted">Poster & Flyer Designer • PKR 1500</div>
+                </div>
+                <div style="text-align:right">
+                  <div style="font-weight:800">4.9 ★</div>
+                  <div class="muted">2 days</div>
+                </div>
+              </div>
+              <p class="muted" style="margin-top:12px">I design clean academic posters and social media banners.</p>
+              <div style="display:flex;gap:8px;margin-top:12px">
+                <a class="btn-outline" href="profile.html">View</a>
+                <a class="btn-primary" href="chat.html">Contact</a>
+              </div>
+            </div>
+
+            <div class="card">
+              <div style="display:flex;gap:12px;align-items:center">
+                <img src="assets/student2.jpg" class="profile-img" alt="">
+                <div style="flex:1">
+                  <strong>Ali Raza</strong>
+                  <div class="muted">Web Developer • PKR 2000</div>
+                </div>
+                <div style="text-align:right">
+                  <div style="font-weight:800">4.7 ★</div>
+                  <div class="muted">3 days</div>
+                </div>
+              </div>
+              <p class="muted" style="margin-top:12px">I build small web apps, dashboards and scripts for student projects.</p>
+              <div style="display:flex;gap:8px;margin-top:12px">
+                <a class="btn-outline" href="profile.html">View</a>
+                <a class="btn-primary" href="chat.html">Contact</a>
+              </div>
+            </div>
+
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="footer">© SkillLink</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

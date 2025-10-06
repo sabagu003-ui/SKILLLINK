@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Login - SkillLink</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="navbar">
+      <div class="logo"><div class="mark">SL</div>SkillLink</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="home.html">Explore</a>
+        <a href="signup.html" class="btn-outline">Sign Up</a>
+      </div>
+    </header>
+
+    <main style="margin-top:28px;display:grid;grid-template-columns:1fr 420px;gap:22px">
+      <section>
+        <div class="hero">
+          <div class="left">
+            <h2>Hire Students for any Task</h2>
+            <p class="muted">Post a job, get offers, chat and release payment after delivery.</p>
+            <div class="search-bar" role="search" aria-label="Search skills">
+              <input id="q" placeholder="Search skills e.g. Poster design, Python tutoring">
+              <button onclick="document.getElementById('search-form').dispatchEvent(new Event('submit'))">Search</button>
+            </div>
+          </div>
+          <div class="right">
+            <img src="assets/banner1.jpg" alt="banner" style="max-width:320px;border-radius:10px">
+          </div>
+        </div>
+
+        <h3 style="margin-top:18px">Popular Categories</h3>
+        <div class="grid">
+          <div class="card">
+            <img src="assets/design.png" class="profile-img" alt="" />
+            <h4>Graphic Design</h4>
+            <p class="muted">Posters, flyers, logos</p>
+          </div>
+          <div class="card">
+            <img src="assets/webdev.png" class="profile-img" alt="" />
+            <h4>Web Development</h4>
+            <p class="muted">Websites, scripts, dashboards</p>
+          </div>
+          <div class="card">
+            <img src="assets/writing.png" class="profile-img" alt="" />
+            <h4>Content Writing</h4>
+            <p class="muted">Essays, descriptions</p>
+          </div>
+          <div class="card">
+            <img src="assets/marketing.png" class="profile-img" alt="" />
+            <h4>Digital Marketing</h4>
+            <p class="muted">Social campaigns, posters</p>
+          </div>
+        </div>
+      </section>
+
+      <aside>
+        <div class="form">
+          <h3>Login</h3>
+          <form onsubmit="event.preventDefault(); alert('Prototype login — go to home'); window.location='home.html'">
+            <label>University Email</label>
+            <input type="email" required placeholder="you@university.edu">
+            <label>Password</label>
+            <input type="password" required placeholder="Password">
+            <div style="display:flex;gap:8px;margin-top:12px">
+              <button class="btn-primary" type="submit">Login</button>
+              <a href="signup.html" class="btn-outline" style="display:inline-flex;align-items:center;justify-content:center">Sign Up</a>
+            </div>
+          </form>
+        </div>
+
+        <div style="height:18px"></div>
+        <div class="form">
+          <h4>Quick Links</h4>
+          <a href="browse.html">Browse profiles</a><br/>
+          <a href="profile.html">Create profile</a>
+        </div>
+      </aside>
+    </main>
+    <footer class="footer">SkillLink Prototype — University Marketplace</footer>
+  </div>
+
+  <form id="search-form" style="display:none"></form>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Profile - SkillLink</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="navbar">
+      <div class="logo"><div class="mark">SL</div>SkillLink</div>
+      <div class="nav-links">
+        <a href="home.html">Explore</a>
+        <a href="browse.html">Browse</a>
+        <a href="profile.html">My Profile</a>
+      </div>
+    </header>
+
+    <main style="margin-top:18px">
+      <div class="profile-header">
+        <img id="profile-pic-preview" src="assets/student3.jpg" alt="Profile" style="width:110px;height:110px;border-radius:12px;object-fit:cover">
+        <div class="profile-info">
+          <h3>Saba</h3>
+          <div class="muted">Visual Designer • Computer Science</div>
+          <div class="badges">
+            <div class="badge">4.8 ★</div>
+            <div class="badge">24 jobs</div>
+            <div class="badge">Available</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:18px;display:grid;grid-template-columns:1fr 340px;gap:18px">
+        <section>
+          <div class="form">
+            <h3>Edit Profile</h3>
+            <form onsubmit="event.preventDefault(); alert('Profile saved (prototype)')">
+              <label>Profile Picture</label>
+              <input id="profile-pic-input" type="file" accept="image/*">
+              <div class="row" style="margin-top:8px">
+                <div class="col">
+                  <label>Full Name</label>
+                  <input type="text" value="Saba">
+                </div>
+                <div class="col">
+                  <label>Department</label>
+                  <input type="text" value="Computer Science">
+                </div>
+              </div>
+
+              <label>Skills (comma separated)</label>
+              <input type="text" value="Poster, Photoshop, Python">
+
+              <label>Education</label>
+              <input type="text" value="BS Computer Science">
+
+              <label>GitHub / Portfolio Link</label>
+              <input type="url" placeholder="https://github.com/username">
+
+              <label>Short Bio</label>
+              <textarea>Designer & student. I help with posters and assignments.</textarea>
+
+              <div style="display:flex;gap:8px;margin-top:12px">
+                <button class="btn-primary" type="submit">Save Changes</button>
+                <a class="btn-outline" href="home.html">Cancel</a>
+              </div>
+            </form>
+          </div>
+
+          <div style="margin-top:18px" class="card">
+            <h4>Portfolio</h4>
+            <div style="display:flex;gap:8px;margin-top:8px">
+              <img src="assets/project1.jpg" style="width:140px;height:90px;border-radius:8px;object-fit:cover">
+              <img src="assets/project2.jpg" style="width:140px;height:90px;border-radius:8px;object-fit:cover">
+              <img src="assets/project3.jpg" style="width:140px;height:90px;border-radius:8px;object-fit:cover">
+            </div>
+          </div>
+        </section>
+
+        <aside>
+          <div class="card">
+            <h4>Profile Stats</h4>
+            <div style="margin-top:8px"><strong>Views</strong><div class="muted">1,234</div></div>
+            <div style="margin-top:8px"><strong>Response Rate</strong><div class="muted">98%</div></div>
+            <div style="margin-top:8px"><strong>Member since</strong><div class="muted">2024</div></div>
+          </div>
+
+          <div class="card" style="margin-top:12px">
+            <h4>Reviews</h4>
+            <div style="margin-top:8px">
+              <strong>Ali</strong>
+              <div class="muted">Great poster, on time. 5★</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="footer">© SkillLink</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
